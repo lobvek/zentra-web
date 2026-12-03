@@ -25,7 +25,7 @@ open('public/index.html','w').write(t)
 css=re.search(r'<style>(.*?)</style>',t,re.S).group(1)
 logo=open('src/LOGO_C.txt').read(); fav=open('src/FAV.txt').read()
 def page(fn,title,body):
-    open('public/'+fn,'w').write(f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} · Zentra Consulting</title><meta name="robots" content="noindex"><link rel="icon" href="{fav}"><style>{css}
+    open('public/'+fn,'w').write(f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} · Zentra Consulting</title><meta name="robots" content="noindex"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>{css}
 .doc{{max-width:760px;margin:0 auto;padding:128px 24px 96px}}.doc h1{{margin-bottom:24px}}.doc h2{{margin:32px 0 12px}}.doc p,.doc li{{margin-bottom:12px}}.top{{position:fixed;top:16px;left:24px}}.top svg{{height:24px;width:auto}}</style></head>
 <body><a class="top" href="index.html" aria-label="Volver a Zentra Consulting">{logo}</a><main class="doc body-3">{body}<p style="margin-top:48px"><a class="btn button-md" href="index.html">Volver al inicio</a></p></main></body></html>''')
 R='Asociación Junior Empresa Astra'; C='G23898026'; D="Carrer de la Ciutat d'Asunción 16, 08030 Barcelona"
