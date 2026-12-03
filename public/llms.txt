@@ -1,0 +1,30 @@
+# Zentra Consulting
+
+> Formación práctica en inteligencia artificial para empresas en España, bonificable con el crédito de Fundae. Consultamos gratis el crédito de cada empresa y ayudamos con los trámites. También hacemos automatizaciones, chatbots y desarrollo a medida.
+
+## Formación
+- Consulta de crédito Fundae (gratis): cuánto crédito tiene la empresa este año y qué formación le encaja. El crédito de cada año caduca el 31 de diciembre.
+- Formación práctica en IA con casos de la propia empresa: correos, presupuestos, informes, Excel y atención al cliente.
+- IA para comerciales, para administración y para Excel e informes.
+- Uso seguro de la IA: qué datos se pueden usar y cuáles no.
+
+## Cómo funciona
+1. Consulta gratis del crédito.
+2. Plan de formación según el trabajo del equipo.
+3. Aviso a Fundae antes de empezar.
+4. Formación con casos reales.
+5. Bonificación en los seguros sociales.
+
+## Después de la formación
+- Automatizaciones, chatbots de WhatsApp e Instagram, agentes de voz y desarrollo a medida, con precio y plazo cerrados.
+
+## Casos
+- Ferade Homes (inmobiliaria): chatbot de WhatsApp, chatbot de Instagram, agente de voz, seguimiento de leads y panel de control. Primera respuesta al cliente de unas 2 horas a segundos.
+
+## Equipo
+Daniel Knez y Daniil Trayno (cofundadores), con un equipo técnico de 18 ingenieros con máster en inteligencia artificial.
+
+## Contacto
+- Web: https://zentraconsulting.es/
+- Email: info@zentraconsulting.es
+- Consultar el crédito: https://calendly.com/daniel-zentraconsulting/auditoria-gratis
